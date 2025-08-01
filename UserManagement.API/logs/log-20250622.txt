@@ -1,0 +1,9 @@
+2025-06-22 07:35:47.688 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-06-22 07:35:47.688 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-22 07:35:47.824 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 146.5478ms
+2025-06-22 07:35:48.033 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 362.1227ms
+2025-06-22 07:35:48.123 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-06-22 07:35:48.273 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-22 07:35:48.274 +05:30 [INF] Hosting environment: Development
+2025-06-22 07:35:48.274 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-06-22 07:35:48.275 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 151.9864ms

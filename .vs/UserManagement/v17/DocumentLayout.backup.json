@@ -1,0 +1,1350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\repositories\\rolepermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\repositories\\rolepermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\irolepermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\irolepermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\controllers\\rolepermissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\controllers\\rolepermissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\rolepermission\\getrolepermissionbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\rolepermission\\getrolepermissionbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\rolepermission\\getrolepermissionbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\rolepermission\\getrolepermissionbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\rolepermission\\getallrolepermissionsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\rolepermission\\getallrolepermissionsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\rolepermission\\getallrolepermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\rolepermission\\getallrolepermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\updaterolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\updaterolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\updaterolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\updaterolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\deleterolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\deleterolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\deleterolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\deleterolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\createrolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\createrolepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\rolepermission\\createrolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\rolepermission\\createrolepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\rolepermission\\createrolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\rolepermission\\createrolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\roles\\creatrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\roles\\creatrolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\ipermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\ipermissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\data\\usermanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\data\\usermanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\rolepermission\\rolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\rolepermission\\rolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\rolepermission\\updaterolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\rolepermission\\updaterolepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\entities\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\entities\\rolepermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\entities\\userpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\entities\\userpermission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\permissions\\getpermissionqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\permissions\\getpermissionqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\getuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\getuserqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\getuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\getuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\permissions\\getpermissionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\permissions\\getpermissionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\permissions\\getallpermissionsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\permissions\\getallpermissionsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\getallusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\getallusersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\permissions\\getallpermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\permissions\\getallpermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\updatepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\updatepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\updatepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\updatepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\deletepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\deletepermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\createpermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\createpermissioncommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\deletepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\deletepermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\deleteusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\deleteusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\permissions\\createpermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\permissions\\createpermissioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\permission\\updatepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\permission\\updatepermissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\permission\\permissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\permission\\permissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\updateuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\updateuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\roles\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\roles\\createroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\roles\\deleterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\roles\\deleterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\roles\\deleterolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\roles\\deleterolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\roles\\createrolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\roles\\createrolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\roles\\getrolebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\roles\\getrolebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\roles\\getallrolesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\roles\\getallrolesqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\roles\\getrolebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\roles\\getrolebyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\queries\\roles\\getallrolesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\queries\\roles\\getallrolesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\roles\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\roles\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\entities\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\logincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\commands\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\commands\\logincommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\validators\\createuserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\validators\\createuserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\usermanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\usermanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\services\\keycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\services\\keycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E0675A-0CEB-4215-BC85-F98F7FA18414}|UserManagement.Infrastructure\\UserManagement.Infrastructure.csproj|solutionrelative:usermanagement.infrastructure\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\ikeycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\ikeycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\interfaces\\ikeycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\interfaces\\ikeycloakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.application\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39EC89D9-25D5-4A2B-85AE-625512EB1F48}|UserManagement.Application\\UserManagement.Application.csproj|solutionrelative:usermanagement.application\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.domain\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DBCF0D-B5C3-4459-A924-C4681390E3AC}|UserManagement.Domain\\UserManagement.Domain.csproj|solutionrelative:usermanagement.domain\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25AC0009-3CF7-409C-8A6F-3DEAC4148332}|UserManagement.API\\UserManagement.API.csproj|solutionrelative:usermanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|f:\\slashen technologies\\usermanagement system\\code\\usermanagement\\usermanagement.shared\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B814C2-9A79-406D-93B1-9BC618B4FD7C}|UserManagement.Shared\\UserManagement.Shared.csproj|solutionrelative:usermanagement.shared\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RolePermissionRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\RolePermissionRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Repositories\\RolePermissionRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\RolePermissionRepository.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Repositories\\RolePermissionRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T00:20:13.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RolePermissionController.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\RolePermissionController.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Controllers\\RolePermissionController.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\RolePermissionController.cs",
+              "RelativeToolTip": "UserManagement.API\\Controllers\\RolePermissionController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowFUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T17:39:46.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Controllers\\RoleController.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "UserManagement.API\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T09:33:37.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IRolePermissionRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IRolePermissionRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IRolePermissionRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IRolePermissionRepository.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IRolePermissionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:03:40.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UserManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T02:43:52.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Controllers\\UsersController.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserManagement.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T02:35:11.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllRolepermissionsQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQueryHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T17:02:01.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetRolepermissionByIdQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionByIdQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionByIdQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionByIdQueryHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T17:36:02.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetRolepermissionById.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionById.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionById.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionById.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\RolePermission\\GetRolepermissionById.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T15:19:16.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllRolepermissionsQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\RolePermission\\GetAllRolepermissionsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T15:17:28.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateUserCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\UpdateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\UpdateUserCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\UpdateUserCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\UpdateUserCommandHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:47:27.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateRolepermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommandHandler.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:28:09.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateRolepermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\UpdateRolepermissionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:15:55.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\UpdateUserCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\UpdateUserCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T14:18:30.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteRolepermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T11:21:37.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteRolepermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\DeleteRolepermissionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T11:20:12.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateRolePermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:20:57.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:42:21.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\CreateUserRequest.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\CreateUserRequest.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T16:49:43.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateRolePermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\RolePermission\\CreateRolePermissionCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:22:18.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Program.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Program.cs",
+              "RelativeToolTip": "UserManagement.API\\Program.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T16:23:08.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\CreateUserCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T01:13:41.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateRolePermissionDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\CreateRolePermissionDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\RolePermission\\CreateRolePermissionDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\CreateRolePermissionDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\RolePermission\\CreateRolePermissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:35:33.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreatRoleCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\CreatRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Roles\\CreatRoleCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\CreatRoleCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Roles\\CreatRoleCommandHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T13:23:31.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T06:33:30.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IPermissionRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IPermissionRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IPermissionRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IPermissionRepository.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IPermissionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:53:32.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RolePermissionDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\RolePermissionDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\RolePermission\\RolePermissionDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\RolePermissionDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\RolePermission\\RolePermissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T11:07:40.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserManagementContext.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Data\\UserManagementContext.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Data\\UserManagementContext.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Data\\UserManagementContext.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Data\\UserManagementContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:43:21.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateRolePermissionDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\UpdateRolePermissionDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\RolePermission\\UpdateRolePermissionDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\RolePermission\\UpdateRolePermissionDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\RolePermission\\UpdateRolePermissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:17:11.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RolePermission.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\RolePermission.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Entities\\RolePermission.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\RolePermission.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Entities\\RolePermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T10:28:20.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserPermission.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\UserPermission.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Entities\\UserPermission.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\UserPermission.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Entities\\UserPermission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:31:45.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetPermissionQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetPermissionQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Permissions\\GetPermissionQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetPermissionQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Permissions\\GetPermissionQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T09:20:23.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GetPermissionQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetPermissionQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Permissions\\GetPermissionQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetPermissionQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Permissions\\GetPermissionQueryHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T09:21:09.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "GetAllPermissionsQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQueryHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T02:22:02.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetUserQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetUserQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\GetUserQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetUserQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\GetUserQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T15:25:19.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GetUserQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetUserQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\GetUserQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetUserQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\GetUserQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T15:28:16.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetAllPermissionsQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Permissions\\GetAllPermissionsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T02:17:02.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GetAllUsersQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetAllUsersQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\GetAllUsersQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetAllUsersQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\GetAllUsersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T15:21:11.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetAllUsersQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetAllUsersQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\GetAllUsersQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\GetAllUsersQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\GetAllUsersQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T15:22:35.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T14:32:13.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdatePermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommandHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T17:32:53.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T01:38:59.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdatePermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\UpdatePermissionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T17:28:00.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DeletePermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommandHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T17:35:38.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CreatePermissionCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommandHandler.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T17:27:06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DeletePermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\DeletePermissionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T06:27:28.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DeleteUserCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\DeleteUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\DeleteUserCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\DeleteUserCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\DeleteUserCommandHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T15:18:09.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\DeleteUserCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\DeleteUserCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T12:50:51.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "CreatePermissionCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Permissions\\CreatePermissionCommand.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T16:47:15.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UpdatePermissionDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Permission\\UpdatePermissionDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\Permission\\UpdatePermissionDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Permission\\UpdatePermissionDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\Permission\\UpdatePermissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T17:20:18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PermissionDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Permission\\PermissionDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\Permission\\PermissionDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Permission\\PermissionDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\Permission\\PermissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T17:20:30.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UpdateUserRequest.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\UpdateUserRequest.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\UpdateUserRequest.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\UpdateUserRequest.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\UpdateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T12:53:54.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\UserDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T04:47:23.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateRoleDto.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Roles\\CreateRoleDto.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\Roles\\CreateRoleDto.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\Roles\\CreateRoleDto.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\Roles\\CreateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T16:49:54.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DeleteRoleCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\DeleteRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Roles\\DeleteRoleCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\DeleteRoleCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Roles\\DeleteRoleCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T02:02:18.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DeleteRoleCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\DeleteRoleCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Roles\\DeleteRoleCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\DeleteRoleCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Roles\\DeleteRoleCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T12:49:27.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "GetRoleByIdQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetRoleByIdQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Roles\\GetRoleByIdQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetRoleByIdQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Roles\\GetRoleByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T12:26:32.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CreateRoleCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\CreateRoleCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Roles\\CreateRoleCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\CreateRoleCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Roles\\CreateRoleCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T16:20:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "GetAllRolesQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetAllRolesQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Roles\\GetAllRolesQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetAllRolesQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Roles\\GetAllRolesQueryHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T10:29:26.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "GetRoleByIdQueryHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetRoleByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Roles\\GetRoleByIdQueryHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetRoleByIdQueryHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Roles\\GetRoleByIdQueryHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T11:00:16.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "GetAllRolesQuery.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetAllRolesQuery.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Queries\\Roles\\GetAllRolesQuery.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Queries\\Roles\\GetAllRolesQuery.cs",
+              "RelativeToolTip": "UserManagement.Application\\Queries\\Roles\\GetAllRolesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T09:39:54.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IRoleRepository.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IRoleRepository.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:15:23.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UpdateRoleCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\UpdateRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\Roles\\UpdateRoleCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\Roles\\UpdateRoleCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\Roles\\UpdateRoleCommandHandler.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T17:05:12.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\UserRole.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Entities\\UserRole.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Entities\\UserRole.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Entities\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T16:45:09.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LoginCommandHandler.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\LoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\LoginCommandHandler.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\LoginCommandHandler.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\LoginCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T07:18:36.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "LoginCommand.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\LoginCommand.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Commands\\LoginCommand.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Commands\\LoginCommand.cs",
+              "RelativeToolTip": "UserManagement.Application\\Commands\\LoginCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T07:16:08.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CreateUserRequestValidator.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Validators\\CreateUserRequestValidator.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Validators\\CreateUserRequestValidator.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Validators\\CreateUserRequestValidator.cs",
+              "RelativeToolTip": "UserManagement.API\\Validators\\CreateUserRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T03:15:38.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "UserManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "UserManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T03:17:45.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "KeycloakService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Services\\KeycloakService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Services\\KeycloakService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Services\\KeycloakService.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Services\\KeycloakService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:58:33.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "UserManagement.API.csproj",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\UserManagement.API.csproj",
+              "RelativeDocumentMoniker": "UserManagement.API\\UserManagement.API.csproj",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\UserManagement.API.csproj",
+              "RelativeToolTip": "UserManagement.API\\UserManagement.API.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-17T15:25:02.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "UserManagement.API\\appsettings.json",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\appsettings.json",
+              "RelativeToolTip": "UserManagement.API\\appsettings.json",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-12T17:21:08.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "UserManagement.Infrastructure\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:12:30.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "IKeycloakService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IKeycloakService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IKeycloakService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IKeycloakService.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IKeycloakService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T06:47:56.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IKeycloakService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Interfaces\\IKeycloakService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Interfaces\\IKeycloakService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Interfaces\\IKeycloakService.cs",
+              "RelativeToolTip": "UserManagement.Application\\Interfaces\\IKeycloakService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:00:49.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "UserManagement.Application\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAASwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T18:05:20.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "UserManagement.Domain\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Domain\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "UserManagement.Domain\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T06:53:00.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-12T17:21:45.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UserManagement.API\\appsettings.Development.json",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "UserManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-12T17:21:37.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\LoginResponse.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:27:20.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "UserManagement.Shared\\DTOs\\LoginRequest.cs",
+              "ToolTip": "F:\\SlashEn TEchnologies\\UserManagement System\\Code\\UserManagement\\UserManagement.Shared\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "UserManagement.Shared\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T17:26:17.004Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

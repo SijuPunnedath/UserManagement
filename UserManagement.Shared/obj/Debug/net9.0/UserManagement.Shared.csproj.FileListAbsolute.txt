@@ -1,0 +1,11 @@
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\bin\Debug\net9.0\UserManagement.Shared.deps.json
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\bin\Debug\net9.0\UserManagement.Shared.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\bin\Debug\net9.0\UserManagement.Shared.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.GeneratedMSBuildEditorConfig.editorconfig
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.AssemblyInfoInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.AssemblyInfo.cs
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.csproj.CoreCompileInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\refint\UserManagement.Shared.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\UserManagement.Shared.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Shared\obj\Debug\net9.0\ref\UserManagement.Shared.dll

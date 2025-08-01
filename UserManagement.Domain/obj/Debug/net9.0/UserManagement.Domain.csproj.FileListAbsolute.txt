@@ -1,0 +1,15 @@
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\bin\Debug\net9.0\UserManagement.Domain.deps.json
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\bin\Debug\net9.0\UserManagement.Domain.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\bin\Debug\net9.0\UserManagement.Domain.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\bin\Debug\net9.0\UserManagement.Shared.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\bin\Debug\net9.0\UserManagement.Shared.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.csproj.AssemblyReference.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.AssemblyInfoInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.AssemblyInfo.cs
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.csproj.CoreCompileInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserMana.AF6DAD17.Up2Date
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\refint\UserManagement.Domain.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\UserManagement.Domain.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Domain\obj\Debug\net9.0\ref\UserManagement.Domain.dll

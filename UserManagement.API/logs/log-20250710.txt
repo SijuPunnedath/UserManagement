@@ -1,0 +1,18 @@
+2025-07-10 05:57:37.601 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 05:57:37.601 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-07-10 05:57:37.734 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-10 05:57:37.735 +05:30 [INF] Hosting environment: Development
+2025-07-10 05:57:37.735 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-07-10 05:57:37.740 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 142.4228ms
+2025-07-10 05:57:37.821 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 234.355ms
+2025-07-10 05:57:37.955 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-07-10 05:57:38.060 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 105.3656ms
+2025-07-10 06:22:21.519 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-07-10 06:22:21.519 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-07-10 06:22:21.639 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 124.1981ms
+2025-07-10 06:22:21.685 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 180.5879ms
+2025-07-10 06:22:21.770 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-07-10 06:22:21.980 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-10 06:22:21.980 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 210.4177ms
+2025-07-10 06:22:21.981 +05:30 [INF] Hosting environment: Development
+2025-07-10 06:22:21.981 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API

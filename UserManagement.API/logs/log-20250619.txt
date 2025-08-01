@@ -1,0 +1,18 @@
+2025-06-19 08:18:36.589 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-19 08:18:36.589 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-06-19 08:18:36.776 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 202.5837ms
+2025-06-19 08:18:36.819 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-19 08:18:36.820 +05:30 [INF] Hosting environment: Development
+2025-06-19 08:18:36.820 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-06-19 08:18:36.829 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 257.9605ms
+2025-06-19 08:18:36.910 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-06-19 08:18:37.108 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 198.398ms
+2025-06-19 08:51:37.405 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-06-19 08:51:37.405 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-19 08:51:37.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 325.5323ms
+2025-06-19 08:51:37.805 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-19 08:51:37.807 +05:30 [INF] Hosting environment: Development
+2025-06-19 08:51:37.809 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-06-19 08:51:37.910 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 533.0977ms
+2025-06-19 08:51:38.069 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-06-19 08:51:38.247 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 178.3713ms

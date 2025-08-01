@@ -1,0 +1,17 @@
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Application.deps.json
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Application.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Application.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Domain.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Shared.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Domain.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\bin\Debug\net9.0\UserManagement.Shared.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.csproj.AssemblyReference.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.AssemblyInfoInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.AssemblyInfo.cs
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.csproj.CoreCompileInputs.cache
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserMana.22515BBA.Up2Date
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\refint\UserManagement.Application.dll
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\UserManagement.Application.pdb
+F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.Application\obj\Debug\net9.0\ref\UserManagement.Application.dll

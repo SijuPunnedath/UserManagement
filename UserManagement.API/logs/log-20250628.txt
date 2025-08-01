@@ -1,0 +1,37 @@
+2025-06-28 07:39:53.633 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/index.html - null null
+2025-06-28 07:39:53.835 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-28 07:39:53.836 +05:30 [INF] Hosting environment: Development
+2025-06-28 07:39:53.837 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-06-28 07:39:54.415 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/index.html - 200 null text/html;charset=utf-8 805.5083ms
+2025-06-28 07:39:54.512 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger-ui-bundle.js - null null
+2025-06-28 07:39:54.626 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/index.css - null null
+2025-06-28 07:39:54.704 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger-ui-standalone-preset.js - null null
+2025-06-28 07:39:54.718 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-06-28 07:39:54.719 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-06-28 07:39:54.719 +05:30 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2025-06-28 07:39:54.720 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/index.css - 200 202 text/css 93.3212ms
+2025-06-28 07:39:54.720 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-28 07:39:54.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 3.3036ms
+2025-06-28 07:39:54.727 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger-ui.css - null null
+2025-06-28 07:39:54.750 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-06-28 07:39:54.821 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/index.js - null null
+2025-06-28 07:39:54.821 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-06-28 07:39:54.824 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/index.js - 200 null application/javascript;charset=utf-8 56.5052ms
+2025-06-28 07:39:54.825 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger-ui-standalone-preset.js - 200 229223 text/javascript 121.635ms
+2025-06-28 07:39:54.877 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger-ui.css - 200 154949 text/css 150.0281ms
+2025-06-28 07:39:54.980 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 261.1195ms
+2025-06-28 07:39:55.067 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger-ui-bundle.js - 200 1485241 text/javascript 557.5367ms
+2025-06-28 07:39:55.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-06-28 07:39:55.546 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 40.5504ms
+2025-06-28 07:39:55.605 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/favicon-32x32.png - null null
+2025-06-28 07:39:55.606 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-06-28 07:39:55.607 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/favicon-32x32.png - 200 628 image/png 1.7602ms
+2025-06-28 07:41:51.670 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-28 07:41:51.670 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/_vs/browserLink - null null
+2025-06-28 07:41:51.915 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 249.0021ms
+2025-06-28 07:41:52.055 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-28 07:41:52.058 +05:30 [INF] Hosting environment: Development
+2025-06-28 07:41:52.058 +05:30 [INF] Content root path: F:\SlashEn TEchnologies\UserManagement System\Code\UserManagement\UserManagement.API
+2025-06-28 07:41:52.094 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/_vs/browserLink - 200 null text/javascript; charset=UTF-8 440.3183ms
+2025-06-28 07:41:52.191 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - null null
+2025-06-28 07:41:52.411 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44336/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 220.7289ms
